@@ -41,3 +41,24 @@ To https://github.com/ghdinesh/MLNotebooks.git
  * [new branch]      main -> main
 branch 'main' set up to track 'origin/main'.
 PS C:\Users\Dineshchandra GH\Downloads\MLNotebooks>
+
+----------------------------------------------------
+git Pull instructions:
+------------------------------------------------------
+git add --renormalize .
+git commit -m "Normalize line endings"
+git push
+
+PS C:\Users\Dineshchandra GH\Downloads\MLNotebooks> git pull
+remote: Enumerating objects: 5, done.
+remote: Counting objects: 100% (5/5), done.
+remote: Compressing objects: 100% (3/3), done.
+remote: Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 1.93 KiB | 141.00 KiB/s, done.
+From https://github.com/ghdinesh/MLNotebooks
+   5a0e091..4d2ae9e  main       -> origin/main
+Updating 5a0e091..4d2ae9e
+Fast-forward
+ README.md | Bin 32 -> 2859 bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+PS C:\Users\Dineshchandra GH\Downloads\MLNotebooks>
